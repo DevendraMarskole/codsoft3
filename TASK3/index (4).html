@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Calculator | Bhavyansh Bhuriya</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="calculator">
+
+        <!-- Header -->
+        <div class="header">
+            <div>
+                <p>SMART CALCULATOR</p>
+                <h1>Calculator</h1>
+            </div>
+
+            <button class="theme-btn" onclick="toggleTheme()">☀</button>
+        </div>
+
+
+        <!-- Display -->
+        <div class="display">
+
+            <div id="history"></div>
+
+            <div id="display">0</div>
+
+        </div>
+
+
+        <!-- Buttons -->
+        <div class="buttons">
+
+            <button class="special" onclick="clearAll()">AC</button>
+            <button class="special" onclick="deleteLast()">DEL</button>
+            <button class="special" onclick="appendValue('(')">(</button>
+            <button class="special" onclick="appendValue(')')">)</button>
+
+            <button onclick="appendValue('7')">7</button>
+            <button onclick="appendValue('8')">8</button>
+            <button onclick="appendValue('9')">9</button>
+            <button class="operator" onclick="appendValue('/')">÷</button>
+
+            <button onclick="appendValue('4')">4</button>
+            <button onclick="appendValue('5')">5</button>
+            <button onclick="appendValue('6')">6</button>
+            <button class="operator" onclick="appendValue('*')">×</button>
+
+            <button onclick="appendValue('1')">1</button>
+            <button onclick="appendValue('2')">2</button>
+            <button onclick="appendValue('3')">3</button>
+            <button class="operator" onclick="appendValue('-')">−</button>
+
+            <button onclick="appendValue('0')" class="zero">0</button>
+            <button onclick="appendValue('.')">.</button>
+            <button class="operator" onclick="appendValue('+')">+</button>
+
+            <button class="function" onclick="square()">x²</button>
+            <button class="function" onclick="squareRoot()">√</button>
+            <button class="function" onclick="percentage()">%</button>
+            <button class="equal" onclick="calculate()">=</button>
+
+        </div>
+
+
+        <!-- Footer -->
+        <div class="footer">
+            Designed by <strong>Bhavyansh Bhuriya</strong>
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
